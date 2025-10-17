@@ -1,0 +1,202 @@
+:root{
+  --grad-start:#0b1220;
+  --grad-mid:#0f1b2d;
+  --grad-end:#0b1220;
+  --glass-bg: rgba(255,255,255,0.06);
+  --glass-border: rgba(255,255,255,0.12);
+  --brand:#3be6b2; /* verde menta para acentos */
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: radial-gradient(1200px 600px at 70% 10%, #0f2a2a20, transparent) ,
+              linear-gradient(135deg, var(--grad-start), var(--grad-mid) 50%, var(--grad-end));
+  color: #eaeef7;
+}
+
+/* NAVBAR */
+.navbar-dark .navbar-nav .nav-link {
+  color: #cbd5e1;
+}
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--brand);
+}
+
+/* HERO */
+.hero {
+  padding-top: 7rem;
+  padding-bottom: 6rem;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw + 1rem, 4.4rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+.hero .subtitle {
+  color: #8fdcc9;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.hero .lead {
+  color: #b8c1d9;
+}
+
+/* Tarjetas “glass” */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 255, 195, 0.2);
+}
+
+/* Secciones */
+.section {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+/* Badges de tecnologías */
+.tech-badge{
+  background: #0f2530;
+  border: 1px solid #1b3944;
+  color:#d8f3ff;
+}
+
+/* Footer */
+.footer{
+  border-top: 1px solid var(--glass-border);
+  color:#a9b3c7;
+}
+
+/* Inputs oscuros */
+.form-control, .form-select, .form-control:focus{
+  background:#0f172a;
+  color:#e5e7eb;
+  border-color:#273041;
+}
+.btn-brand {
+  background-color: #00ffc3;
+  border: none;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-brand:hover {
+  background-color: #00e0b0;
+  transform: translateY(-2px);
+}
+
+.cover-img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* ===== Texto ===== */
+.card-title {
+  color: #00ffc3;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  color: #d1d5db;
+}
+
+.object-fit-contain { object-fit: contain; }
+
+/* en tu App.css / index.css */
+.cover-img {
+  height: 260px;      /* prueba 220–320 según te guste */
+  object-fit: cover;
+  width: 100%;
+}
+
+/* =======================
+   Contacto: Alto Contraste
+   ======================= */
+.contact-contrast {
+  /* fondo un poco más sólido que .glass */
+  background: rgba(18, 27, 39, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  color: #f8fbff; /* texto por defecto muy claro */
+}
+
+/* Títulos y labels */
+.contact-contrast .form-label {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* Inputs */
+.contact-contrast .form-control,
+.contact-contrast textarea.form-control {
+  background-color: #0f1a2b !important;      /* mucho contraste */
+  border: 1px solid #2b3a55 !important;
+  color: #eaf2ff !important;
+}
+
+/* Placeholder visible */
+.contact-contrast .form-control::placeholder {
+  color: #cbd5e1 !important;                  /* gris claro */
+  opacity: 1 !important;
+}
+
+/* Focus en inputs */
+.contact-contrast .form-control:focus {
+  border-color: #00ffc3 !important;
+  box-shadow: 0 0 0 0.2rem rgba(0, 255, 195, 0.18) !important;
+}
+
+/* Botón conserva tu estilo */
+.contact-contrast .btn-brand {
+  filter: none;
+}
+
+/* Si usas auto-relleno del navegador (Chrome) que deja amarillo) */
+.contact-contrast input:-webkit-autofill,
+.contact-contrast textarea:-webkit-autofill {
+  -webkit-text-fill-color: #eaf2ff !important;
+  -webkit-box-shadow: 0 0 0px 1000px #0f1a2b inset !important;
+  caret-color: #eaf2ff !important;
+}
+
+/* ===== Píldoras de tecnologías con icono ===== */
+.tech-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .35rem .6rem;
+  border-radius: 9999px;
+  background: rgba(15, 37, 48, 0.9);
+  border: 1px solid #1b3944;
+  color: #d8f3ff;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.tech-icon {
+  font-size: 1rem; /* tamaño del icono */
+  opacity: .95;
+}
+
+/* opcional: pequeño brillo al hover */
+.tech-pill:hover {
+  border-color: rgba(0,255,195,.35);
+  box-shadow: 0 0 0 1px rgba(0,255,195,.15);
+}
